@@ -39,7 +39,7 @@ The staff-level framing: VLAs *execute* short tasks; they do not *plan* long one
 - Wenlong Huang, Fei Xia, Ted Xiao, et al. *Inner Monologue: Embodied Reasoning through Planning with Language Models*. CoRL 2022. [arXiv:2207.05608](https://arxiv.org/abs/2207.05608). The feedback-into-the-LLM pattern.
 - Ishika Singh, Valts Blukis, Arsalan Mousavian, et al. *ProgPrompt: Generating Situated Robot Task Plans using Large Language Models*. ICRA 2023. [arXiv:2209.11302](https://arxiv.org/abs/2209.11302). A CaP-adjacent variant.
 - Shirin Joshi, Sulabh Kumra, et al. *LLM-Grounder / VLMaps / NLMap*. The semantic-map grounding line.
-- OpenAI / Anthropic / Google. *Tool-use + agent-framework papers.* <!-- needs-research: the specific tool-use evaluation benchmarks (τ-bench, GAIA, SWE-bench, etc.) the ai-eval-engineer peer uses; keep that boundary in the hand-off, not here --> Relevant for the agentic-AI peer hand-off; not re-authored here.
+- OpenAI / Anthropic / Google. *Tool-use + agent-framework papers.* Relevant for the agentic-AI peer hand-off; the specific tool-use benchmark list lives with the `ai-eval-engineer` / `senior-agentic-ai-engineer` tracks and is not re-authored here.
 
 ### Cross-reference
 
@@ -169,7 +169,7 @@ The LLM's role is to **name keypoints and constraint functions** — not to plan
 
 ReKep's publication uses classical motion planners rather than VLAs, but the composition is straightforward in principle: each stage becomes an instruction the VLA executes with the keypoint constraint as a reward or feasibility check; the stage-transition check re-invokes the VLA or hands back to the planner if the VLA fails.
 
-Open-weights ReKep-with-VLA is not yet a published recipe at scale; the composition is an active area in 2026. <!-- needs-research: the state of ReKep + VLA composition in published 2026 results -->
+Open-weights ReKep-with-VLA is not yet a published recipe at scale; keypoint- and constraint-conditioned VLAs are an active area in 2026 (see the hierarchical and keypoint-guided VLA lines on arXiv), but no canonical ReKep-plus-open-VLA composition has settled.
 
 ### Where ReKep wins
 

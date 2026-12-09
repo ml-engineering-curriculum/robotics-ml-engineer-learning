@@ -23,7 +23,7 @@ This chapter walks the π₀ architecture, the flow-matching head at engineer de
 ### Primary
 
 - Kevin Black, Noah Brown, Danny Driess, et al. (Physical Intelligence). *π₀: A Vision-Language-Action Flow Model for General Robot Control*. 2024. [arXiv:2410.24164](https://arxiv.org/abs/2410.24164). [physicalintelligence.company/blog/pi0](https://www.physicalintelligence.company/blog/pi0). [github.com/Physical-Intelligence/openpi](https://github.com/Physical-Intelligence/openpi).
-- Physical Intelligence. *π₀.₅: A VLA Model with Open-World Generalization*. 2025. [physicalintelligence.company/blog/pi05](https://www.physicalintelligence.company/blog/pi05). <!-- needs-research: the π₀.₅ paper's exact arXiv / release URL; confirm on the openpi repo before publishing -->
+- Physical Intelligence. *π₀.₅: A Vision-Language-Action Model with Open-World Generalization*. 2025. [arXiv:2504.16054](https://arxiv.org/abs/2504.16054). [physicalintelligence.company/blog/pi05](https://www.physicalintelligence.company/blog/pi05).
 
 ### Backbone component
 
@@ -115,7 +115,7 @@ The output is the velocity of a (chunk_length × action_dim) matrix under the fl
 
 ## The published training recipe
 
-Physical Intelligence trained π₀ on **~10k hours** of real robot data across ~68 embodiment / task variants (mobile manipulators, bimanual arms, etc.) plus **a slice of OXE**. The exact pretraining compute is not public at the time of writing. <!-- needs-research: the exact pretraining compute (GPU-hours, hardware) if ever disclosed by Physical Intelligence -->
+Physical Intelligence trained π₀ on **~10k hours** of real robot data across ~68 embodiment / task variants (mobile manipulators, bimanual arms, etc.) plus **a slice of OXE**. The exact pretraining compute (GPU-hours, hardware) is not public at the time of writing.
 
 The headline recipe the engineer actually runs is the **open-weights post-training** path: start from the released π₀ (or π₀.₅) checkpoint and post-train on the deployment corpus.
 

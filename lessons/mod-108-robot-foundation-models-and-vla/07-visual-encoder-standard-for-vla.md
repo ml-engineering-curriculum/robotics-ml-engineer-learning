@@ -128,7 +128,7 @@ How each VLA in the module is integrated with its encoder, and what the engineer
 
 ### GR00T N1
 
-- Default: SigLIP-flavoured vision (closer inspection on the NVIDIA release). <!-- needs-research: the exact vision-tower components of GR00T N1 / N1.5; confirm on the Isaac-GR00T release notes -->
+- Default: NVIDIA's **Eagle-2** VLM as the System-2 backbone — a SigLIP-2 ViT-L/14 image encoder feeding a SmolLM2 language model (GR00T N1 whitepaper, [arXiv:2503.14734](https://arxiv.org/abs/2503.14734)). N1.5 keeps the same shape but **freezes** the Eagle (upgraded to Eagle-2.5) during post-training (see the [`nvidia/GR00T-N1.5-3B`](https://huggingface.co/nvidia/GR00T-N1.5-3B) model card).
 - Swap-in: constrained by the Isaac stack's expectations; outside the Isaac ecosystem, a DINOv2 concat requires custom integration.
 
 ### RDT-1B

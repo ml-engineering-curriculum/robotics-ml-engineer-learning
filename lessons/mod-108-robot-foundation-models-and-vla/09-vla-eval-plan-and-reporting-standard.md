@@ -38,7 +38,7 @@ The staff-level framing: *every VLA promotion is accompanied by an eval report t
 ### Hallucination / grounding (LLM side, for cross-reference only)
 
 - Yuxuan Zhang, Jian Guo, et al. *Survey of Hallucination in Natural Language Generation*. ACM CSUR 2023. The LLM-side terminology this chapter translates.
-- Potsawee Manakul, Adian Liusie, Mark J. F. Gales. *SelfCheckGPT*. 2023. [arXiv:2303.08896](https://arxiv.org/abs/2303.08896). <!-- needs-research: citation for the specific robotics-hallucination survey, if one exists in 2026 - otherwise the module authors the robotics version ourselves -->
+- Potsawee Manakul, Adian Liusie, Mark J. F. Gales. *SelfCheckGPT*. 2023. [arXiv:2303.08896](https://arxiv.org/abs/2303.08896). A dedicated robotics-hallucination survey has not settled in 2026; the closest analogues are the VLA-safety and VLA-failure-detection lines (e.g. [arXiv:2604.23775](https://arxiv.org/abs/2604.23775)), and this chapter adapts the LLM-side terminology for the robotics case itself.
 
 ### Statistical reporting
 

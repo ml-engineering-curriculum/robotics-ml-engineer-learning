@@ -97,7 +97,7 @@ Rule-of-thumb per surface:
 | Bimanual | ALOHA-flavoured sub-datasets (added post-OXE-v1), `bridge` subset |
 | Humanoid | Not in OXE v1 at the scale needed; GR00T (chapter 06) is the right starting point |
 
-<!-- needs-research: the exact post-v1 OXE dataset additions have continued through 2025–2026; the engineer should confirm the latest dataset list on the OXE project page before committing to a subset -->
+The post-v1 additions (Stretch, ALOHA-flavoured, and later contributions) are tracked on the OXE project page — [robotics-transformer-x.github.io](https://robotics-transformer-x.github.io/) — which the engineer should re-check before committing to a subset.
 
 ### Step 2 — Preprocess
 

@@ -26,7 +26,7 @@ The chapter closes the "compare open VLA families" learning objective. Chapter 0
 
 - NVIDIA Research. *NVIDIA Isaac GR00T N1: An Open Foundation Model for Generalist Humanoid Robots*. 2025. [arXiv:2503.14734](https://arxiv.org/abs/2503.14734). [github.com/NVIDIA/Isaac-GR00T](https://github.com/NVIDIA/Isaac-GR00T).
 - NVIDIA Isaac Sim + Isaac Lab + Omniverse documentation. [developer.nvidia.com/isaac-sim](https://developer.nvidia.com/isaac-sim), [isaac-sim.github.io/IsaacLab](https://isaac-sim.github.io/IsaacLab/).
-- NVIDIA. *GR00T-Teleop / GR00T-Mimic / GR00T-Dreams blog + release notes.* <!-- needs-research: the exact GR00T N1.5 release details; confirm the current version on the Isaac-GR00T repo and the NVIDIA GR00T blog --> [developer.nvidia.com/isaac/gr00t](https://developer.nvidia.com/isaac/gr00t).
+- NVIDIA. *GR00T-Teleop / GR00T-Mimic / GR00T-Dreams blog + release notes.* [developer.nvidia.com/isaac/gr00t](https://developer.nvidia.com/isaac/gr00t). The N1.5 refresh (announced at COMPUTEX, May 2025) is on Hugging Face as [`nvidia/GR00T-N1.5-3B`](https://huggingface.co/nvidia/GR00T-N1.5-3B); check the [Isaac-GR00T releases page](https://github.com/NVIDIA/Isaac-GR00T/releases) for later point versions.
 - Shuang Li, Qifeng Wu, et al. *HumanPlus / Humanoid foundation model lineage.* The surrounding humanoid-VLA ecosystem.
 
 ### RDT-1B
